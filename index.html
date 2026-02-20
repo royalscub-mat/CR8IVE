@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CR8IVE Studio</title>
+    <meta
+      name="description"
+      content="CR8IVE Studio builds and ships interactive Fortnite experiences while mentoring the next wave of creators."
+    />
+    <meta property="og:title" content="CR8IVE Studio" />
+    <meta
+      property="og:description"
+      content="Small team. Big ambition. Build, mentor, and publish with CR8IVE."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a0a0b" />
+    <link rel="icon" type="image/svg+xml" href="./images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-effects" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="logo" href="./index.html">CR8IVE</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" class="site-nav">
+          <a class="active-link" href="./index.html">Home</a>
+          <a href="./index.html#about">About</a>
+          <a href="./projects.html">Projects</a>
+          <a href="./intern-program.html">Intern Program</a>
+          <a href="./join-us.html">Join Us</a>
+          <a href="./index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero container reveal">
+        <div class="eyebrow">Fortnite Development Studio</div>
+        <h1><span>CR8IVE</span></h1>
+        <p class="tagline">
+          Building Fortnite Experiences
+          <br />
+          <span>Powered by New Talent.</span>
+        </p>
+        <p class="hero-copy">
+          A development studio where aspiring creators turn ideas into playable worlds.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="./projects.html">View Projects</a>
+          <a class="btn btn-secondary" href="./join-us.html">Join the Studio</a>
+        </div>
+      </section>
+
+      <section id="about" class="section container reveal">
+        <div class="section-title-wrap">
+          <h2>What We Do</h2>
+          <p>Three pillars that define our studio approach.</p>
+        </div>
+        <div class="cards-3">
+          <article class="card">
+            <h3>Develop</h3>
+            <p>We build original Fortnite experiences using UEFN.</p>
+          </article>
+          <article class="card">
+            <h3>Mentor</h3>
+            <p>We guide new developers through real production cycles.</p>
+          </article>
+          <article class="card">
+            <h3>Publish</h3>
+            <p>We ship playable maps, not just ideas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt reveal">
+        <div class="container feature-grid">
+          <div class="feature-image-wrap">
+            <img src="./images/project-timed.png" alt="Timed Course project" />
+            <span class="status status-live">Published</span>
+          </div>
+          <div class="feature-content">
+            <h2>Featured Project</h2>
+            <h3>Timed Course</h3>
+            <p class="lead">Lead Developer: <strong>RoyalsCub</strong></p>
+            <p>
+              Finish the course in 30 seconds, with random map selections and
+              high replay value for squads.
+            </p>
+            <a class="inline-link" href="./project-detail.html?id=timed-course">View Project</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container reveal">
+        <div class="section-title-wrap narrow">
+          <h2>Why CR8IVE Exists</h2>
+          <p>
+            Talented creators often have ideas but lack structure. CR8IVE fills that
+            gap with mentorship, real deadlines, and published outcomes.
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <footer id="contact" class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <span class="logo">CR8IVE</span>
+          <span class="year">© 2026</span>
+        </div>
+        <span class="active"><i></i>Active Studio</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Join Us | CR8IVE Studio</title>
+    <meta
+      name="description"
+      content="Apply to join CR8IVE Studio and build Fortnite experiences with mentorship and structure."
+    />
+    <link rel="icon" type="image/svg+xml" href="./images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-effects" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="logo" href="./index.html">CR8IVE</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" class="site-nav">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#about">About</a>
+          <a href="./projects.html">Projects</a>
+          <a href="./intern-program.html">Intern Program</a>
+          <a class="active-link" href="./join-us.html">Join Us</a>
+          <a href="./index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="section container reveal join-shell">
+        <div class="section-title-wrap">
+          <h1 class="page-title"><span>Join Us</span></h1>
+          <p>We're not looking for experts. We're looking for effort.</p>
+        </div>
+
+        <div class="join-card">
+          <form
+            class="join-form"
+            action="https://formsubmit.co/royalscub@gmail.com"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="New CR8IVE Join Application" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_next" value="https://example.com/thanks" />
+
+            <label>
+              Name *
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </label>
+
+            <label>
+              Discord Username *
+              <input
+                type="text"
+                id="discord"
+                name="discord"
+                placeholder="username#0000 or @username"
+                required
+              />
+            </label>
+
+            <label>
+              Experience Level
+              <select id="experience_level" name="experience_level">
+                <option value="">Select your experience level</option>
+                <option value="Beginner - Just starting out">Beginner - Just starting out</option>
+                <option value="Some Experience - Built a few things">Some Experience - Built a few things</option>
+                <option value="Intermediate - Comfortable with UEFN">Intermediate - Comfortable with UEFN</option>
+              </select>
+            </label>
+
+            <label>
+              Why do you want to join CR8IVE? *
+              <textarea
+                id="why_join"
+                name="why_join"
+                rows="4"
+                placeholder="Tell us what motivates you to apply..."
+                required
+              ></textarea>
+            </label>
+
+            <label>
+              Portfolio URL (optional)
+              <input
+                type="url"
+                id="portfolio_url"
+                name="portfolio_url"
+                placeholder="Link to your work, social, etc."
+              />
+            </label>
+
+            <label>
+              What skills do you want to develop?
+              <textarea
+                id="skills_to_develop"
+                name="skills_to_develop"
+                rows="3"
+                placeholder="Level design, scripting, game mechanics, etc."
+              ></textarea>
+            </label>
+
+            <button class="btn btn-primary join-submit" type="submit">Submit Application</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <span class="logo">CR8IVE</span>
+          <span class="year">© 2026</span>
+        </div>
+        <span class="active"><i></i>Active Studio</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

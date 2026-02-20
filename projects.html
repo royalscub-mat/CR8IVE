@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | CR8IVE Studio</title>
+    <meta
+      name="description"
+      content="Explore Fortnite experiences built by CR8IVE Studio from concept to launch."
+    />
+    <link rel="icon" type="image/svg+xml" href="./images/logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-effects" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="grid"></div>
+    </div>
+
+    <header class="site-header">
+      <div class="container nav-shell">
+        <a class="logo" href="./index.html">CR8IVE</a>
+        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
+        <nav id="main-nav" class="site-nav">
+          <a href="./index.html">Home</a>
+          <a href="./index.html#about">About</a>
+          <a class="active-link" href="./projects.html">Projects</a>
+          <a href="./intern-program.html">Intern Program</a>
+          <a href="./join-us.html">Join Us</a>
+          <a href="./index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="section container reveal">
+        <div class="section-title-wrap">
+          <h1 class="page-title">Our <span>Projects</span></h1>
+          <p>Fortnite experiences built by our team, from concept to published.</p>
+        </div>
+
+        <div class="project-grid cards reveal">
+          <article class="project-card">
+            <a class="project-link" href="./project-detail.html?id=explosives-vs-cars">
+              <div class="project-image-wrap">
+                <img src="./images/project-explosive.svg" alt="Explosives vs Cars" />
+                <span class="status status-dev">In Development</span>
+              </div>
+              <div class="project-card-body">
+                <h3>Explosives vs Cars</h3>
+                <p class="meta">RoyalsCub</p>
+                <p class="desc">High-chaos objective mode with destructible pressure points.</p>
+                <span class="inline-link">View Details</span>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card">
+            <a class="project-link" href="./project-detail.html?id=timed-course">
+              <div class="project-image-wrap">
+                <img src="./images/project-timed.png" alt="Timed Course" />
+                <span class="status status-live">Published</span>
+              </div>
+              <div class="project-card-body">
+                <h3>Timed Course</h3>
+                <p class="meta">RoyalsCub</p>
+                <p class="desc">Finish the course in 30 seconds on rotating challenge layouts.</p>
+                <span class="inline-link">View Details</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-shell">
+        <div>
+          <span class="logo">CR8IVE</span>
+          <span class="year">© 2026</span>
+        </div>
+        <span class="active"><i></i>Active Studio</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
