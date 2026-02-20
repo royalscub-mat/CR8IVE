@@ -47,55 +47,77 @@ if (joinForm) {
   });
 }
 
-const projectData = {
-  'timed-course': {
-    title: 'Timed Course',
-    image: './images/project-timed.svg',
-    status: 'Published',
-    statusClass: 'status-live',
-    lead: 'RoyalsCub',
-    date: 'Feb 2026',
-    description:
-      'Finish the course in 30 seconds with randomly selected maps and race your friends for the fastest clear.'
-  },
-  'explosives-vs-cars': {
-    title: 'Explosives vs Cars',
-    image: './images/project-explosive.svg',
-    status: 'In Development',
-    statusClass: 'status-dev',
-    lead: 'RoyalsCub',
-    date: 'Mar 2026',
-    description:
-      'An asymmetrical mode where explosive control and vehicle momentum collide across compact objective arenas.'
+const projects = Array.isArray(window.CR8IVE_PROJECTS) ? window.CR8IVE_PROJECTS : [];
+
+function getStatusClass(status) {
+  return status === 'Published' ? 'status-live' : 'status-dev';
+}
+
+const projectListRoot = document.querySelector('[data-project-list]');
+if (projectListRoot) {
+  if (!projects.length) {
+    projectListRoot.innerHTML = '<p class="empty-state">No projects yet. Add one in projects-data.js.</p>';
+  } else {
+    projectListRoot.innerHTML = projects
+      .map((project) => {
+        const statusClass = getStatusClass(project.status);
+        return `
+          <article class="project-card reveal on">
+            <div class="project-image-wrap">
+              <img src="${project.image}" alt="${project.title}" />
+              <span class="status ${statusClass}">${project.status}</span>
+            </div>
+            <div class="project-card-body">
+              <h3>${project.title}</h3>
+              <p class="meta">${project.lead}</p>
+              <p class="desc">${project.description}</p>
+              <div class="project-actions">
+                <a class="inline-link" href="./project-detail.html?id=${project.id}">View Details</a>
+                <a class="btn btn-play" href="${project.playUrl}" target="_blank" rel="noopener noreferrer">Play It Today</a>
+              </div>
+            </div>
+          </article>
+        `;
+      })
+      .join('');
   }
-};
+}
 
 const detailRoot = document.querySelector('[data-project-detail]');
 if (detailRoot) {
   const params = new URLSearchParams(window.location.search);
-  const id = params.get('id') || 'timed-course';
-  const project = projectData[id] || projectData['timed-course'];
+  const id = params.get('id') || (projects[0] && projects[0].id);
+  const fallback = projects[0] || null;
+  const project = projects.find((item) => item.id === id) || fallback;
 
-  const imageEl = detailRoot.querySelector('[data-project-image]');
-  const statusEl = detailRoot.querySelector('[data-project-status]');
-  const titleEl = detailRoot.querySelector('[data-project-title]');
-  const leadEl = detailRoot.querySelector('[data-project-lead]');
-  const dateEl = detailRoot.querySelector('[data-project-date]');
-  const descEl = detailRoot.querySelector('[data-project-description]');
-
-  if (imageEl) {
-    imageEl.src = project.image;
-    imageEl.alt = project.title;
+  if (!project) {
+    detailRoot.innerHTML = '<p class="empty-state">No project data found. Add entries in projects-data.js.</p>';
   }
 
-  if (statusEl) {
-    statusEl.textContent = project.status;
-    statusEl.classList.remove('status-live', 'status-dev');
-    statusEl.classList.add(project.statusClass);
-  }
+  if (project) {
+    const imageEl = detailRoot.querySelector('[data-project-image]');
+    const statusEl = detailRoot.querySelector('[data-project-status]');
+    const titleEl = detailRoot.querySelector('[data-project-title]');
+    const leadEl = detailRoot.querySelector('[data-project-lead]');
+    const dateEl = detailRoot.querySelector('[data-project-date]');
+    const descEl = detailRoot.querySelector('[data-project-description]');
+    const playEl = detailRoot.querySelector('[data-project-play]');
 
-  if (titleEl) titleEl.textContent = project.title;
-  if (leadEl) leadEl.textContent = project.lead;
-  if (dateEl) dateEl.textContent = project.date;
-  if (descEl) descEl.textContent = project.description;
+    if (imageEl) {
+      imageEl.src = project.image;
+      imageEl.alt = project.title;
+    }
+
+    if (statusEl) {
+      statusEl.textContent = project.status;
+      statusEl.classList.remove('status-live', 'status-dev');
+      statusEl.classList.add(getStatusClass(project.status));
+    }
+
+    if (titleEl) titleEl.textContent = project.title;
+    if (leadEl) leadEl.textContent = project.lead;
+    if (dateEl) dateEl.textContent = project.startDate;
+    if (descEl) descEl.textContent = project.description;
+    if (playEl) playEl.href = project.playUrl;
+  }
 }

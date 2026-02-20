@@ -30,11 +30,10 @@
         <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu</button>
         <nav id="main-nav" class="site-nav">
           <a href="./index.html">Home</a>
-          <a href="./index.html#about">About</a>
           <a class="active-link" href="./projects.html">Projects</a>
           <a href="./intern-program.html">Intern Program</a>
           <a href="./join-us.html">Join Us</a>
-          <a href="./index.html#contact">Contact</a>
+          <a href="./contact.html">Contact</a>
         </nav>
       </div>
     </header>
@@ -46,37 +45,7 @@
           <p>Fortnite experiences built by our team, from concept to published.</p>
         </div>
 
-        <div class="project-grid cards reveal">
-          <article class="project-card">
-            <a class="project-link" href="./project-detail.html?id=explosives-vs-cars">
-              <div class="project-image-wrap">
-                <img src="./images/project-explosive.svg" alt="Explosives vs Cars" />
-                <span class="status status-dev">In Development</span>
-              </div>
-              <div class="project-card-body">
-                <h3>Explosives vs Cars</h3>
-                <p class="meta">RoyalsCub</p>
-                <p class="desc">High-chaos objective mode with destructible pressure points.</p>
-                <span class="inline-link">View Details</span>
-              </div>
-            </a>
-          </article>
-
-          <article class="project-card">
-            <a class="project-link" href="./project-detail.html?id=timed-course">
-              <div class="project-image-wrap">
-                <img src="./images/project-timed.png" alt="Timed Course" />
-                <span class="status status-live">Published</span>
-              </div>
-              <div class="project-card-body">
-                <h3>Timed Course</h3>
-                <p class="meta">RoyalsCub</p>
-                <p class="desc">Finish the course in 30 seconds on rotating challenge layouts.</p>
-                <span class="inline-link">View Details</span>
-              </div>
-            </a>
-          </article>
-        </div>
+        <div class="project-grid cards reveal" data-project-list></div>
       </section>
     </main>
 
@@ -90,6 +59,7 @@
       </div>
     </footer>
 
+    <script src="./projects-data.js"></script>
     <script src="./script.js"></script>
   </body>
 </html>

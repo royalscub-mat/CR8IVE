@@ -356,6 +356,28 @@ h1 span {
   font-weight: 600;
 }
 
+.project-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.detail-actions {
+  margin-top: 1.1rem;
+}
+
+.btn-play {
+  background: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+.btn-play:hover {
+  background: #3b82f6;
+}
+
 .join-form {
   max-width: 740px;
   margin: 0 auto;
@@ -457,6 +479,14 @@ textarea:focus {
   margin-bottom: 0.7rem;
 }
 
+.empty-state {
+  color: var(--muted);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  padding: 1rem;
+}
+
 .project-detail {
   max-width: 860px;
 }
@@ -534,6 +564,26 @@ textarea:focus {
   border: 1px solid var(--border);
   border-radius: 0.8rem;
   padding: 0.9rem;
+}
+
+.thank-you-shell {
+  min-height: calc(100vh - 11rem);
+}
+
+.thank-you-note {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.thank-you-bottom {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.9rem;
+  justify-items: center;
+}
+
+.thank-you-bottom p {
+  color: #d4d4d8;
 }
 
 .site-footer {
